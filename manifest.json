@@ -1,0 +1,17 @@
+{
+  "name": "Desi Road",
+  "short_name": "Desi Road",
+  "description": "Desi Road - Restaurant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f0e9",
+  "theme_color": "#bb5b36",
+  "icons": [
+    {
+      "src": "assets/icons/logo-mark.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

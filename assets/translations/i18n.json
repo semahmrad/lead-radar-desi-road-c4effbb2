@@ -1,0 +1,465 @@
+{
+  "defaultLanguage": "fr",
+  "languages": [
+    "fr",
+    "en",
+    "ar"
+  ],
+  "seo": {
+    "title": "Desi Road Paris | Restaurant Gastronomique Saint-Germain-des-Prés",
+    "description": "Découvrez Desi Road à Paris. Une cuisine moderne et raffinée dans un cadre élégant au cœur de Saint-Germain-des-Prés. Réservations locales et vente à emporter.",
+    "keywords": [
+      "Desi Road Paris",
+      "Restaurant Saint-Germain-des-Prés",
+      "Restaurant haut de gamme Paris",
+      "Service sur place Paris",
+      "Dîner chic Paris 6"
+    ]
+  },
+  "content": {
+    "fr": {
+      "metaTitle": "Desi Road Paris | Restaurant Gastronomique Saint-Germain-des-Prés",
+      "metaDescription": "Découvrez Desi Road à Paris. Une cuisine moderne et raffinée dans un cadre élégant au cœur de Saint-Germain-des-Prés. Réservations locales et vente à emporter.",
+      "nav": {
+        "about": "A propos",
+        "services": "Services",
+        "gallery": "Galerie",
+        "reviews": "Avis",
+        "contact": "Contact"
+      },
+      "hero": {
+        "eyebrow": "Gastronomie Moderne",
+        "title": "Desi Road Paris",
+        "subtitle": "Une escale raffinée au cœur de Saint-Germain-des-Prés.",
+        "description": "Découvrez une cuisine vibrante et authentique, servie dans un cadre élégant et chaleureux. Une invitation au voyage pensée pour éveiller vos sens.",
+        "primaryCta": "Contacter sur WhatsApp",
+        "secondaryCta": "Voir les services"
+      },
+      "about": {
+        "eyebrow": "A propos",
+        "title": "Notre Histoire, Votre Table",
+        "body": "Né d'une passion pour les saveurs authentiques et le design soigné, Desi Road réinvente l'expérience du partage culinaire. Dans une atmosphère feutrée aux teintes terre de sienne, nous célébrons la rencontre entre tradition et modernité gastronomique, portée par un accueil attentif."
+      },
+      "services": {
+        "eyebrow": "Services",
+        "title": "Nos Services",
+        "intro": "Pour un déjeuner d'affaires, un dîner intime ou un événement mémorable, nous adaptons notre savoir-faire à vos exigences.",
+        "items": [
+          {
+            "title": "Service sur place",
+            "description": "Une immersion sensorielle au sein de notre salle élégante, guidée par une équipe dévouée."
+          },
+          {
+            "title": "Vente à emporter",
+            "description": "Retrouvez la signature de notre chef chez vous, emballée avec le plus grand soin."
+          },
+          {
+            "title": "Réservations locales",
+            "description": "Assurez-vous la meilleure table en réservant directement auprès de notre équipe."
+          },
+          {
+            "title": "Commandes pour groupes",
+            "description": "Des menus sur mesure et un accueil personnalisé pour vos événements privés ou professionnels."
+          }
+        ]
+      },
+      "highlights": {
+        "eyebrow": "Points forts",
+        "title": "Pourquoi Nous Choisir",
+        "items": [
+          {
+            "title": "Contact direct",
+            "description": "Une ligne ouverte et réactive par téléphone ou WhatsApp pour répondre instantanément à vos demandes."
+          },
+          {
+            "title": "Présentation claire",
+            "description": "Une carte transparente mettant en valeur la fraîcheur de nos ingrédients et l'origine de nos produits."
+          },
+          {
+            "title": "Présence locale",
+            "description": "Un ancrage fort dans le quartier pour vous offrir un lieu de vie convivial et accessible au quotidien."
+          }
+        ]
+      },
+      "gallery": {
+        "eyebrow": "Galerie",
+        "title": "L'Atmosphère Desi Road",
+        "intro": "Un aperçu en images de notre univers esthétique, entre précision culinaire et convivialité.",
+        "captions": [
+          "Notre plat signature, harmonie de textures et d'épices.",
+          "L'ambiance chaleureuse de notre salle au crépuscule.",
+          "Le geste précis du chef apportant la touche finale.",
+          "Les détails soignés d'une table dressée pour vous recevoir."
+        ]
+      },
+      "reviews": {
+        "eyebrow": "Reputation",
+        "title": "Vos Témoignages",
+        "summary": "La confiance et la fidélité de nos clients sont nos plus belles récompenses au quotidien."
+      },
+      "contact": {
+        "eyebrow": "Contact",
+        "title": "Nous Rejoindre",
+        "intro": "Situé idéalement à Paris, notre équipe est prête à vous accueillir ou à préparer votre commande."
+      },
+      "form": {
+        "title": "Une demande particulière ?",
+        "intro": "Envoyez-nous un message directement. Nous vous répondrons dans les plus brefs délais pour organiser votre venue."
+      },
+      "faq": {
+        "eyebrow": "FAQ",
+        "title": "Questions Fréquentes",
+        "items": [
+          {
+            "question": "Où se trouve précisément le restaurant ?",
+            "answer": "Notre établissement est situé à Paris, dans le quartier historique de Saint-Germain-des-Prés, facilement accessible en transports."
+          },
+          {
+            "question": "Comment effectuer une réservation de groupe ?",
+            "answer": "Pour les commandes de groupe et événements, vous pouvez nous contacter directement par téléphone ou via le formulaire pour obtenir un menu personnalisé."
+          },
+          {
+            "question": "Proposez-vous des options végétariennes sur place ?",
+            "answer": "Oui, notre carte est pensée pour inclure une sélection soignée et raffinée de plats adaptés aux différents régimes alimentaires."
+          },
+          {
+            "question": "Quels sont les délais pour la vente à emporter ?",
+            "answer": "Les commandes à emporter sont préparées à la minute pour garantir leur fraîcheur, généralement prêtes en 15 à 20 minutes."
+          }
+        ]
+      },
+      "footer": {
+        "tagline": "Une expérience mémorable à chaque table."
+      },
+      "ui": {
+        "navAbout": "A propos",
+        "navServices": "Services",
+        "navGallery": "Galerie",
+        "navReviews": "Avis",
+        "navContact": "Contact",
+        "languageLabel": "Langue",
+        "addressLabel": "Adresse",
+        "phoneLabel": "Telephone",
+        "emailLabel": "Email",
+        "hoursLabel": "Horaires",
+        "ratingLabel": "Note",
+        "openMap": "Ouvrir la carte",
+        "whatsAppLabel": "WhatsApp",
+        "formNameLabel": "Nom",
+        "formPhoneLabel": "Telephone",
+        "formMessageLabel": "Message",
+        "formSubmitLabel": "Envoyer sur WhatsApp",
+        "formNamePlaceholder": "Votre nom",
+        "formPhonePlaceholder": "Votre numero",
+        "formMessagePlaceholder": "Bonjour, je souhaite obtenir plus d informations sur vos services.",
+        "noHours": "Horaires communiques sur demande",
+        "galleryBadge": "Photos",
+        "featureBadge": "Atouts",
+        "reviewBadge": "Confiance",
+        "contactBadge": "Disponible",
+        "faqBadge": "Questions",
+        "viewOnMaps": "Voir sur Google Maps",
+        "viewReviews": "Voir les avis Google",
+        "writeReview": "Laisser un avis",
+        "callNow": "Appeler maintenant",
+        "sendOnWhatsapp": "Demarrer sur WhatsApp"
+      }
+    },
+    "en": {
+      "metaTitle": "Desi Road Paris | Restaurant Gastronomique Saint-Germain-des-Prés",
+      "metaDescription": "Découvrez Desi Road à Paris. Une cuisine moderne et raffinée dans un cadre élégant au cœur de Saint-Germain-des-Prés. Réservations locales et vente à emporter.",
+      "nav": {
+        "about": "About",
+        "services": "Services",
+        "gallery": "Gallery",
+        "reviews": "Reviews",
+        "contact": "Contact"
+      },
+      "hero": {
+        "eyebrow": "Modern Gastronomy",
+        "title": "Desi Road Paris",
+        "subtitle": "A refined culinary stop in the heart of Saint-Germain-des-Prés.",
+        "description": "Discover vibrant, authentic cuisine served in an elegant and welcoming setting. A curated invitation to a sensory journey.",
+        "primaryCta": "Contact on WhatsApp",
+        "secondaryCta": "View services"
+      },
+      "about": {
+        "eyebrow": "About",
+        "title": "Our Story, Your Table",
+        "body": "Born from a passion for authentic flavors and thoughtful design, Desi Road reinvents the experience of shared dining. In an intimate atmosphere with warm terra-cotta tones, we celebrate the harmony between culinary tradition and modern elegance."
+      },
+      "services": {
+        "eyebrow": "Services",
+        "title": "Our Services",
+        "intro": "Whether for a business lunch, an intimate dinner, or a memorable gathering, we tailor our expertise to your needs.",
+        "items": [
+          {
+            "title": "Dine-in Experience",
+            "description": "A sensory immersion in our elegant dining room, guided by a dedicated team."
+          },
+          {
+            "title": "Takeaway Service",
+            "description": "Enjoy our chef's signature creations at home, packaged with the utmost care."
+          },
+          {
+            "title": "Local Reservations",
+            "description": "Secure the perfect table by booking directly with our hospitality team."
+          },
+          {
+            "title": "Group Bookings",
+            "description": "Bespoke menus and personalized attention for your private or corporate events."
+          }
+        ]
+      },
+      "highlights": {
+        "eyebrow": "Highlights",
+        "title": "Our Core Strengths",
+        "items": [
+          {
+            "title": "Direct Contact",
+            "description": "A responsive line via phone or WhatsApp to assist you instantly with your requests."
+          },
+          {
+            "title": "Clear Presentation",
+            "description": "A transparent menu highlighting the absolute freshness and origin of our ingredients."
+          },
+          {
+            "title": "Local Presence",
+            "description": "Deeply rooted in the neighborhood, providing a warm and accessible venue every day."
+          }
+        ]
+      },
+      "gallery": {
+        "eyebrow": "Gallery",
+        "title": "The Desi Road Ambiance",
+        "intro": "A visual glimpse into our aesthetic world, balancing culinary precision and comfort.",
+        "captions": [
+          "Our signature dish, a perfect harmony of textures and spices.",
+          "The warm and welcoming ambiance of our dining room at twilight.",
+          "The precise touch of the chef adding the final detail.",
+          "Intimate details of a table carefully set for your arrival."
+        ]
+      },
+      "reviews": {
+        "eyebrow": "Reputation",
+        "title": "Guest Reviews",
+        "summary": "The trust and appreciation of our guests remain our greatest reward every single day."
+      },
+      "contact": {
+        "eyebrow": "Contact",
+        "title": "Visit Us",
+        "intro": "Ideally located in Paris, our team is ready to welcome you or prepare your premium takeaway order."
+      },
+      "form": {
+        "title": "Special Request?",
+        "intro": "Send us a direct message. We will respond promptly to help you plan your dining experience."
+      },
+      "faq": {
+        "eyebrow": "FAQ",
+        "title": "Frequently Asked Questions",
+        "items": [
+          {
+            "question": "Where exactly is the restaurant located?",
+            "answer": "Our establishment is located in Paris, within the historic Saint-Germain-des-Prés district, easily accessible by public transport."
+          },
+          {
+            "question": "How can I arrange a booking for a large group?",
+            "answer": "For group orders and private events, please contact us directly via phone or WhatsApp to receive a tailored menu proposition."
+          },
+          {
+            "question": "Are there vegetarian options available on the menu?",
+            "answer": "Yes, our menu is carefully curated to feature a refined selection of dishes suitable for various dietary preferences."
+          },
+          {
+            "question": "How long does it take to prepare a takeaway order?",
+            "answer": "To guarantee absolute freshness, all takeaway orders are prepared to order and are typically ready within 15 to 20 minutes."
+          }
+        ]
+      },
+      "footer": {
+        "tagline": "A memorable experience at every table."
+      },
+      "ui": {
+        "navAbout": "About",
+        "navServices": "Services",
+        "navGallery": "Gallery",
+        "navReviews": "Reviews",
+        "navContact": "Contact",
+        "languageLabel": "Language",
+        "addressLabel": "Address",
+        "phoneLabel": "Phone",
+        "emailLabel": "Email",
+        "hoursLabel": "Hours",
+        "ratingLabel": "Rating",
+        "openMap": "Open map",
+        "whatsAppLabel": "WhatsApp",
+        "formNameLabel": "Name",
+        "formPhoneLabel": "Phone",
+        "formMessageLabel": "Message",
+        "formSubmitLabel": "Send on WhatsApp",
+        "formNamePlaceholder": "Your name",
+        "formPhonePlaceholder": "Your phone number",
+        "formMessagePlaceholder": "Hello, I would like more information about your services.",
+        "noHours": "Hours available on request",
+        "galleryBadge": "Photos",
+        "featureBadge": "Highlights",
+        "reviewBadge": "Trust",
+        "contactBadge": "Available",
+        "faqBadge": "FAQ",
+        "viewOnMaps": "View on Google Maps",
+        "viewReviews": "Read Google reviews",
+        "writeReview": "Leave a review",
+        "callNow": "Call now",
+        "sendOnWhatsapp": "Start on WhatsApp"
+      }
+    },
+    "ar": {
+      "metaTitle": "Desi Road Paris | Restaurant Gastronomique Saint-Germain-des-Prés",
+      "metaDescription": "Découvrez Desi Road à Paris. Une cuisine moderne et raffinée dans un cadre élégant au cœur de Saint-Germain-des-Prés. Réservations locales et vente à emporter.",
+      "nav": {
+        "about": "من نحن",
+        "services": "الخدمات",
+        "gallery": "المعرض",
+        "reviews": "التقييم",
+        "contact": "تواصل"
+      },
+      "hero": {
+        "eyebrow": "فن الطهي الحديث",
+        "title": "ديسي رود باريس",
+        "subtitle": "وجهة راقية في قلب حي سان جيرمان دي بري.",
+        "description": "اكتشفوا مطبخاً حيوياً وأصيلاً يُقدّم في أجواء أنيقة ودافئة. دعوة فاخرة لرحلة توقظ الحواس.",
+        "primaryCta": "تواصل عبر واتساب",
+        "secondaryCta": "عرض الخدمات"
+      },
+      "about": {
+        "eyebrow": "من نحن",
+        "title": "قصتنا على طاولتكم",
+        "body": "مستوحى من الشغف بالنكهات الأصيلة والتصميم المدروس، يعيد ديسي رود ابتكار تجربة الطعام المشترك. في أجواء حميمية بظلال التيراكوتا الدافئة، نحتفي بالتناغم بين التقاليد العريقة واللمسات العصرية."
+      },
+      "services": {
+        "eyebrow": "الخدمات",
+        "title": "خدماتنا",
+        "intro": "سواء لغداء عمل، أو عشاء رومانسي، أو مناسبة خاصة، نحن نشكل خبرتنا لتلبية تطلعاتكم.",
+        "items": [
+          {
+            "title": "الخدمة في المطعم",
+            "description": "تجربة حسية غامرة في صالتنا الأنيقة، تحت إشراف فريق عمل متميز."
+          },
+          {
+            "title": "الوجبات الجاهزة",
+            "description": "استمتعوا بأطباق الشيف المتميزة في منازلكم، مغلفة بكل عناية وإتقان."
+          },
+          {
+            "title": "الحجوزات المحلية",
+            "description": "اضمنوا الطاولة المثالية عبر التواصل المباشر مع فريق الضيافة لدينا."
+          },
+          {
+            "title": "طلبات المجموعات",
+            "description": "قوائم طعام مخصصة واستقبال متميز يناسب فعالياتكم الخاصة والمهنية."
+          }
+        ]
+      },
+      "highlights": {
+        "eyebrow": "نقاط القوة",
+        "title": "ركائز تميزنا",
+        "items": [
+          {
+            "title": "اتصال مباشر",
+            "description": "خط تواصل سريع ومباشر عبر الهاتف أو الواتساب لتلبية طلباتكم فوراً."
+          },
+          {
+            "title": "عرض واضح",
+            "description": "قائمة طعام شفافة تبرز طراوة المكونات ومصادر منتجاتنا بكل وضوح."
+          },
+          {
+            "title": "حضور محلي",
+            "description": "ارتباط وثيق بالحي لنوفر لكم وجهة مريحة ومرحبة بشكل يومي."
+          }
+        ]
+      },
+      "gallery": {
+        "eyebrow": "المعرض",
+        "title": "أجواء ديسي رود",
+        "intro": "لمحة بصرية تجسد دقة الطهي ودفء المكان في مطعمنا.",
+        "captions": [
+          "طبقنا الخاص، تناغم مثالي بين القوام والتوابل.",
+          "الأجواء الدافئة والمرحبة لصالوننا عند الغروب.",
+          "اللمسات الدقيقة للشيف وهو يضع اللمسة النهائية.",
+          "تفاصيل أنيقة لطاولة جُهزت خصيصاً لاستقبالكم."
+        ]
+      },
+      "reviews": {
+        "eyebrow": "السمعة",
+        "title": "آراء ضيوفنا",
+        "summary": "ثقة عملائنا وتقديرهم هما أكبر مكافأة لنا في عملنا اليومي."
+      },
+      "contact": {
+        "eyebrow": "تواصل",
+        "title": "تواصلوا معنا",
+        "intro": "بموقعنا المثالي في باريس، يسعد فريقنا باستقبالكم أو تجهيز طلباتكم الفاخرة."
+      },
+      "form": {
+        "title": "هل لديكم طلب خاص؟",
+        "intro": "أرسلوا لنا رسالة مباشرة، وسنقوم بالرد عليكم سريعاً لتنسيق زيارتكم."
+      },
+      "faq": {
+        "eyebrow": "الأسئلة الشائعة",
+        "title": "الأسئلة الشائعة",
+        "items": [
+          {
+            "question": "أين يقع المطعم تحديداً؟",
+            "answer": "يقع مطعمنا في باريس، داخل حي سان جيرمان دي بري التاريخي، ويسهل الوصول إليه عبر وسائل النقل العام."
+          },
+          {
+            "question": "كيف يمكنني تنظيم حجز لمجموعة كبيرة؟",
+            "answer": "بالنسبة لطلبات المجموعات والفعاليات، يرجى الاتصال بنا عبر الهاتف أو الواتساب للحصول على اقتراح قائمة مخصصة."
+          },
+          {
+            "question": "هل تتوفر خيارات نباتية في قائمة الطعام؟",
+            "answer": "نعم، تم إعداد قائمة الطعام بعناية لتشمل خيارات نباتية راقية ومبتكرة تناسب مختلف الرغبات."
+          },
+          {
+            "question": "ما هو الوقت المستغرق لتجهيز الطلبات الخارجية؟",
+            "answer": "لضمان الطراوة المطلقة، يتم تحضير الطلبات الخارجية فور طلبها، وتستغرق عادةً بين 15 إلى 20 دقيقة."
+          }
+        ]
+      },
+      "footer": {
+        "tagline": "تجربة لا تُنسى على كل طاولة."
+      },
+      "ui": {
+        "navAbout": "من نحن",
+        "navServices": "الخدمات",
+        "navGallery": "المعرض",
+        "navReviews": "التقييم",
+        "navContact": "تواصل",
+        "languageLabel": "اللغة",
+        "addressLabel": "العنوان",
+        "phoneLabel": "الهاتف",
+        "emailLabel": "البريد",
+        "hoursLabel": "الأوقات",
+        "ratingLabel": "التقييم",
+        "openMap": "فتح الخريطة",
+        "whatsAppLabel": "واتساب",
+        "formNameLabel": "الاسم",
+        "formPhoneLabel": "الهاتف",
+        "formMessageLabel": "الرسالة",
+        "formSubmitLabel": "إرسال عبر واتساب",
+        "formNamePlaceholder": "اسمك",
+        "formPhonePlaceholder": "رقم الهاتف",
+        "formMessagePlaceholder": "مرحباً، أريد معرفة المزيد عن خدماتكم.",
+        "noHours": "ساعات العمل متاحة عند الطلب",
+        "galleryBadge": "صور",
+        "featureBadge": "المزايا",
+        "reviewBadge": "ثقة",
+        "contactBadge": "متاح",
+        "faqBadge": "الأسئلة",
+        "viewOnMaps": "عرض على خرائط Google",
+        "viewReviews": "عرض تقييمات Google",
+        "writeReview": "إضافة تقييم",
+        "callNow": "اتصل الآن",
+        "sendOnWhatsapp": "ابدأ عبر واتساب"
+      }
+    }
+  }
+}

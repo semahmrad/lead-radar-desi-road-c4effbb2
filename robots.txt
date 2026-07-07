@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://semahmrad.github.io/lead-radar-desi-road-c4effbb2/sitemap.xml
